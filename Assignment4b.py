@@ -1,0 +1,5 @@
+text=input("enter text")
+words=text.lower().split()
+unique_words=set(words)
+print("unique words in text",unique_words)
+print("unique words in text",len(unique_words))
